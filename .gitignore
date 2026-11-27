@@ -1,0 +1,14 @@
+# 与本项目无关的本地目录，不纳入版本管理
+.vscode/
+.screenshots/
+.trae-html-share-packages/
+flutter-book-demos-main/
+
+# Gradle 构建产物
+today_eat_app/android/build/
+today_eat_app/android/.gradle/
+today_eat_app/ios/Pods/
+
+# 系统与编辑器临时文件
+Thumbs.db
+.DS_Store
